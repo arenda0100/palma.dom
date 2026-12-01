@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#10150E">
+  <title>Palma dom — аренда дома с баней и бассейном в Витебске</title>
+  <meta name="description" content="Palma dom, Витебск: дом до 20 человек, русская баня, сауна, бассейн, бильярд, зона барбекю. Принимаем гостей с 2013 года. Оценка на Booking.com — 9,9.">
+  <link rel="icon" type="image/png" href="assets/logo.png">
+
+  <!-- Шрифты -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Onest:wght@300;400;500&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="is-loading">
+
+  <!-- ============ ЗАГРУЗЧИК ============ -->
+  <div class="loader" id="loader" aria-hidden="true">
+    <img class="loader__logo" src="assets/logo.png" alt="" width="180" height="180">
+    <div class="loader__word">Palma <em>dom</em></div>
+  </div>
+
+  <!-- ============ ФОНОВЫЕ СЛОИ (небо, тени листьев, зерно) ============ -->
+  <div class="sky" id="sky" aria-hidden="true"></div>
+  <div class="leaf-shadow" id="leafShadow" aria-hidden="true"></div>
+  <div class="grain" aria-hidden="true"></div>
+
+  <!-- ============ ШАПКА ============ -->
+  <header class="header" id="header">
+    <a class="brand" href="#top" aria-label="Palma dom — в начало">
+      <img class="brand__dial" src="assets/logo.png" alt="" width="44" height="44">
+      <span class="brand__name">Palma <em>dom</em></span>
+    </a>
+
+    <div class="clock" aria-live="off">
+      <span class="clock__label">на сайте сейчас</span>
+      <span class="clock__time" id="clockTime">06:00</span>
+    </div>
+
+    <a class="header__call" href="#booking" data-magnetic>Забронировать</a>
+  </header>
+
+  <!-- ============ БОКОВАЯ ШКАЛА СУТОК ============ -->
+  <nav class="rail" id="rail" aria-label="Навигация по суткам">
+    <a href="#s14" data-target="s14"><span>14:00</span></a>
+    <a href="#s16" data-target="s16"><span>16:00</span></a>
+    <a href="#s19" data-target="s19"><span>19:00</span></a>
+    <a href="#s21" data-target="s21"><span>21:00</span></a>
+    <a href="#s00" data-target="s00"><span>00:00</span></a>
+    <a href="#s11" data-target="s11"><span>11:00</span></a>
+    <a href="#booking" data-target="booking"><span>билет</span></a>
+  </nav>
+
+  <main id="top">
+
+    <!-- ============ ВХОД: видео на весь экран ============ -->
+    <section class="scene scene--hero scene--dark" id="hero"
+             data-time="06:00" data-sky="#C9D2C4,#EEE6D2">
+
+      <!-- видео на весь экран -->
+      <div class="hero__bg" aria-hidden="true">
+        <video id="heroVideo"
+               src="assets/hero.mp4"
+               poster="assets/hero-poster.jpg"
+               autoplay muted loop playsinline
+               preload="auto"
+               disablepictureinpicture></video>
+      </div>
+
+      <div class="scene__inner">
+        <div class="scene__text">
+          <p class="eyebrow reveal">Аренда дома · Баня · Витебск</p>
+          <h1 class="display" id="heroTitle">
+            <span class="line"><span class="line__in">Сутки</span></span>
+            <span class="line"><span class="line__in"><em>на острове</em></span></span>
+          </h1>
+          <p class="lead reveal">Один день в Palma dom: от заселения в 14:00 до выселения в 12:00. Листайте вниз — день идёт вместе со скроллом.</p>
+          <div class="hero__facts reveal">
+            <span>Принимаем гостей с 2013 года</span>
+            <span>9,9 на Booking.com</span>
+          </div>
+          <div class="scroll-hint reveal" aria-hidden="true"><i></i><span>листать</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 14:00 ЗАЕЗД ============ -->
+    <section class="scene" id="s14"
+             data-time="14:00" data-sky="#8EC5DB,#DCEBEF">
+      <div class="scene__inner scene__inner--split">
+        <div class="scene__text">
+          <p class="time-tag"><b>14:00</b> заезд</p>
+          <h2 class="display display--m">
+            <span class="line"><span class="line__in">Дом</span></span>
+            <span class="line"><span class="line__in"><em>и территория</em></span></span>
+          </h2>
+          <dl class="specs reveal">
+            <div><dt>Территория</dt><dd>1500 м²</dd></div>
+            <div><dt>Вместимость</dt><dd>до 20 человек</dd></div>
+            <div><dt>Спальных мест</dt><dd>10</dd></div>
+          </dl>
+          <div class="cols reveal">
+            <div>
+              <h3 class="mini">Где спать</h3>
+              <ul class="ticks">
+                <li>3 двуспальные кровати</li>
+                <li>1 двуспальный диван</li>
+                <li>2 одноместных дивана</li>
+              </ul>
+            </div>
+            <div>
+              <h3 class="mini">Комфорт</h3>
+              <ul class="ticks">
+                <li>камин</li>
+                <li>полы с подогревом</li>
+                <li>кондиционер</li>
+                <li>телевизор</li>
+                <li>Wi-Fi</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <!-- сюда позже встанет фото дома -->
+        <figure class="media media--tall" data-photo="house" data-parallax="0.12"><span>фото: дом</span></figure>
+      </div>
+    </section>
+
+    <!-- ============ 16:00 БАССЕЙН ============ -->
+    <section class="scene" id="s16"
+             data-time="16:00" data-sky="#6FB6D6,#BFE1E8">
+      <div class="scene__inner scene__inner--split scene__inner--flip">
+        <div class="scene__text">
+          <p class="time-tag"><b>16:00</b> бассейн</p>
+          <h2 class="display display--m">
+            <span class="line"><span class="line__in">Бассейн</span></span>
+            <span class="line"><span class="line__in"><em>под открытым небом</em></span></span>
+          </h2>
+          <ul class="ticks ticks--big reveal">
+            <li>открытый бассейн 3×4 м</li>
+            <li>детская площадка</li>
+            <li>качели</li>
+          </ul>
+          <p class="note reveal">Уличный бассейн не работает с 22:00 до 09:00. Стеклянную посуду и бокалы к бассейну проносить нельзя.</p>
+        </div>
+        <figure class="media media--wide" data-photo="pool" data-parallax="0.1"><span>фото: бассейн</span></figure>
+      </div>
+    </section>
+
+    <!-- ============ 19:00 БАРБЕКЮ ============ -->
+    <section class="scene" id="s19"
+             data-time="19:00" data-sky="#E4A857,#F3D9A4">
+      <div class="scene__inner scene__inner--split">
+        <div class="scene__text">
+          <p class="time-tag"><b>19:00</b> барбекю</p>
+          <h2 class="display display--m">
+            <span class="line"><span class="line__in">Золотой час</span></span>
+            <span class="line"><span class="line__in"><em>у мангала</em></span></span>
+          </h2>
+          <p class="lead reveal">Зона барбекю: большая деревянная беседка, мангал, дрова, шампуры, решётка.</p>
+          <p class="price-line reveal"><span>Зона барбекю</span><b>50 BYN</b></p>
+        </div>
+        <figure class="media media--tall" data-photo="bbq" data-parallax="0.12"><span>фото: беседка</span></figure>
+      </div>
+    </section>
+
+    <!-- ============ 21:00 БАНЯ ============ -->
+    <section class="scene scene--dark" id="s21"
+             data-time="21:00" data-sky="#3A4A5E,#6B5A52">
+      <div class="scene__inner scene__inner--split scene__inner--flip">
+        <div class="scene__text">
+          <p class="time-tag"><b>21:00</b> баня</p>
+          <h2 class="display display--m">
+            <span class="line"><span class="line__in">Пар</span></span>
+            <span class="line"><span class="line__in"><em>и сумерки</em></span></span>
+          </h2>
+          <ul class="ticks ticks--big reveal">
+            <li>русская баня</li>
+            <li>сауна</li>
+          </ul>
+          <p class="note reveal">Баню и камин растапливает хозяин дома — самостоятельно растапливать нельзя.</p>
+        </div>
+        <figure class="media media--wide" data-photo="banya" data-parallax="0.1"><span>фото: баня</span></figure>
+      </div>
+    </section>
+
+    <!-- ============ 00:00 БИЛЬЯРД И КАМИН ============ -->
+    <section class="scene scene--dark" id="s00"
+             data-time="00:00" data-sky="#10150E,#1B2418">
+      <div class="scene__inner scene__inner--split">
+        <div class="scene__text">
+          <p class="time-tag"><b>00:00</b> бильярд и камин</p>
+          <h2 class="display display--m">
+            <span class="line"><span class="line__in">Ночь</span></span>
+            <span class="line"><span class="line__in"><em>без спешки</em></span></span>
+          </h2>
+          <ul class="ticks ticks--big reveal">
+            <li>бильярд</li>
+            <li>камин</li>
+            <li>полы с подогревом</li>
+          </ul>
+          <p class="price-line reveal"><span>Бильярд</span><b>50 BYN</b></p>
+          <p class="price-line reveal"><span>Растопка камина</span><b>20 BYN</b></p>
+        </div>
+        <figure class="media media--tall" data-photo="billiard" data-parallax="0.12"><span>фото: бильярд / камин</span></figure>
+      </div>
+    </section>
+
+    <!-- ============ 11:00 УТРО ============ -->
+    <section class="scene" id="s11"
+             data-time="11:00" data-sky="#C9D2C4,#EEE6D2">
+      <div class="scene__inner scene__inner--center">
+        <p class="time-tag"><b>11:00</b> утро</p>
+        <h2 class="display display--l">
+          <span class="line"><span class="line__in">Выселение</span></span>
+          <span class="line"><span class="line__in"><em>до 12:00</em></span></span>
+        </h2>
+        <p class="lead reveal">Вот и сутки. А теперь соберём ваши: выберите дату, гостей и пакет — билет посчитает цену.</p>
+        <a class="btn" href="#booking" data-magnetic>Оформить билет</a>
+      </div>
+    </section>
+
+    <!-- ============ ФИНАЛ: БИЛЕТ ============ -->
+    <section class="scene scene--ticket" id="booking"
+             data-time="12:00" data-sky="#3F4A2C,#2A3320">
+      <div class="scene__inner">
+
+        <p class="time-tag time-tag--light"><b>Билет</b> на сутки в Palma dom</p>
+        <h2 class="display display--m display--light">
+          <span class="line"><span class="line__in">Соберите</span></span>
+          <span class="line"><span class="line__in"><em>свои сутки</em></span></span>
+        </h2>
+
+        <div class="ticket" id="ticket">
+
+          <!-- ЛЕВАЯ ЧАСТЬ: выбор -->
+          <form class="ticket__form" id="ticketForm" autocomplete="off" novalidate>
+
+            <div class="field">
+              <label class="field__label" for="fDate">Дата заезда</label>
+              <input class="field__input" type="date" id="fDate" name="date">
+              <span class="field__hint" id="dateHint">Будни — пн–чт, выходные — пт–вс</span>
+            </div>
+
+            <div class="field">
+              <span class="field__label" id="guestsLabel">Гостей</span>
+              <div class="stepper" role="group" aria-labelledby="guestsLabel">
+                <button type="button" class="stepper__btn" id="guestsMinus" aria-label="Меньше гостей">−</button>
+                <output class="stepper__val" id="fGuests">4</output>
+                <button type="button" class="stepper__btn" id="guestsPlus" aria-label="Больше гостей">+</button>
+              </div>
+              <span class="field__hint">Дом вмещает до 20 человек</span>
+            </div>
+
+            <!--
+              ЦЕНЫ ЖИВУТ ЗДЕСЬ — меняйте только числа в data-атрибутах.
+              Цены в сторис датированы 11 августа: перед запуском сверьте.
+              data-weekday / data-weekend — цена в BYN (0 = нет данных, покажем «уточняйте»).
+              data-max — максимум гостей для пакета.
+              data-includes — что входит (для скрытия лишних доп. услуг в калькуляторе).
+            -->
+            <fieldset class="packs">
+              <legend class="field__label">Пакет</legend>
+
+              <label class="pack">
+                <input type="radio" name="pack" value="all" checked
+                       data-name="Все включено"
+                       data-weekday="1100" data-weekend="1300"
+                       data-max="20" data-includes="billiard,bbq">
+                <span class="pack__card">
+                  <span class="pack__title">Все включено</span>
+                  <span class="pack__meta">до 20 человек · 10 спальных мест · заселение с 14:00, выселение до 12:00</span>
+                  <span class="pack__list">баня · бассейн · бильярд · банкетный зал · зона барбекю · кухня · спальные комнаты</span>
+                  <span class="pack__price">1100 BYN <small>пн–чт</small> · 1300 BYN <small>пт–вс</small></span>
+                </span>
+              </label>
+
+              <label class="pack">
+                <input type="radio" name="pack" value="evening"
+                       data-name="На вечерок"
+                       data-weekday="700" data-weekend="0"
+                       data-max="20" data-includes="">
+                <span class="pack__card">
+                  <span class="pack__title">На вечерок</span>
+                  <span class="pack__meta">без ночлега · заселение с 16:00, выселение до 23:00</span>
+                  <span class="pack__list">баня · бассейн · кухня · банкетный зал · комната отдыха<br><em>не входят: спальня, барбекю, бильярд</em></span>
+                  <span class="pack__price">700 BYN <small>пн–чт</small></span>
+                  <span class="pack__note">На выходные — только накануне (за 2–3 дня), если дата свободна</span>
+                </span>
+              </label>
+
+              <label class="pack">
+                <input type="radio" name="pack" value="two"
+                       data-name="Для двоих"
+                       data-weekday="700" data-weekend="0"
+                       data-max="4" data-includes="billiard,bbq">
+                <span class="pack__card">
+                  <span class="pack__title">Для двоих</span>
+                  <span class="pack__meta">подойдёт для небольшой компании до 4 человек · заселение с 16:00, выселение до 12:00</span>
+                  <span class="pack__list">баня · бассейн · бильярд · зона барбекю · кухня · банкетный зал · 1–2 спальни</span>
+                  <span class="pack__price">700–800 BYN <small>пн–чт</small></span>
+                  <span class="pack__note">На выходные — только накануне (за 2–3 дня), если дата свободна</span>
+                </span>
+              </label>
+            </fieldset>
+
+            <fieldset class="extras">
+              <legend class="field__label">Дополнительно</legend>
+              <label class="check" data-extra="billiard">
+                <input type="checkbox" name="extra" value="billiard" data-price="50" data-name="Бильярд">
+                <span>Бильярд <b>50 BYN</b></span>
+              </label>
+              <label class="check" data-extra="bbq">
+                <input type="checkbox" name="extra" value="bbq" data-price="50" data-name="Зона барбекю">
+                <span>Зона барбекю <b>50 BYN</b></span>
+              </label>
+              <label class="check" data-extra="fire">
+                <input type="checkbox" name="extra" value="fire" data-price="20" data-name="Растопка камина">
+                <span>Растопка камина <b>20 BYN</b></span>
+              </label>
+            </fieldset>
+          </form>
+
+          <!-- перфорация билета -->
+          <div class="ticket__tear" aria-hidden="true"></div>
+
+          <!-- ПРАВАЯ ЧАСТЬ: корешок билета -->
+          <aside class="ticket__stub" aria-live="polite">
+            <p class="stub__brand">Palma <em>dom</em></p>
+            <dl class="stub__rows">
+              <div><dt>Дата</dt><dd id="sDate">—</dd></div>
+              <div><dt>День</dt><dd id="sDay">—</dd></div>
+              <div><dt>Гостей</dt><dd id="sGuests">4</dd></div>
+              <div><dt>Пакет</dt><dd id="sPack">Все включено</dd></div>
+              <div><dt>Доп.</dt><dd id="sExtras">—</dd></div>
+            </dl>
+            <div class="stub__total">
+              <span>Итого</span>
+              <b id="sTotal">—</b>
+            </div>
+            <p class="stub__note" id="sNote">Предварительный расчёт. Точную цену и свободные даты подтвердим лично.</p>
+
+            <div class="stub__actions">
+              <a class="btn btn--solid" id="btnDirect" href="https://ig.me/m/palma.dom" target="_blank" rel="noopener" data-magnetic>Написать в Instagram</a>
+              <a class="btn btn--ghost" href="tel:+375292588588" data-magnetic>Позвонить: +375 29 258-85-88</a>
+              <a class="btn btn--ghost" href="tel:+375297100866" data-magnetic>Позвонить: +375 29 710-08-66</a>
+              <button class="btn btn--ghost" type="button" id="btnCopy">Скопировать заявку</button>
+            </div>
+            <p class="stub__toast" id="toast" role="status"></p>
+          </aside>
+        </div>
+
+        <!-- Текст заявки (JS собирает и подставляет сюда, он же копируется) -->
+        <textarea id="orderText" class="visually-hidden" readonly aria-hidden="true" tabindex="-1"></textarea>
+
+        <!-- ПРАВИЛА — «мелкий шрифт на билете» -->
+        <div class="terms">
+          <h3 class="terms__title">Условия</h3>
+
+          <details class="term">
+            <summary>Бронирование и оплата</summary>
+            <ol>
+              <li>Свяжитесь с нами в direct или по телефону и уточните, свободна ли нужная дата.</li>
+              <li>Внесите предоплату лично или переводом. После предоплаты дата считается забронированной.</li>
+              <li>Накануне подтвердите актуальность брони.</li>
+              <li>Вторая часть оплаты производится при заезде.</li>
+            </ol>
+          </details>
+
+          <details class="term">
+            <summary>Отмена бронирования</summary>
+            <ul>
+              <li>За 14 и более дней до заезда — предоплата возвращается полностью.</li>
+              <li>Менее 14 дней до заезда — предоплата <b>не</b> возвращается.</li>
+            </ul>
+          </details>
+
+          <details class="term">
+            <summary>Правила проживания</summary>
+            <p>Запрещено:</p>
+            <ul>
+              <li>использовать салюты, бенгальские огни, свечи, конфетти (в доме и на улице);</li>
+              <li>курить в доме;</li>
+              <li>разводить огонь вне зоны мангала;</li>
+              <li>самостоятельно растапливать баню и камин;</li>
+              <li>мусорить на территории дома и прилегающей территории;</li>
+              <li>использовать уличный бассейн в период с 22:00 до 09:00;</li>
+              <li>заселяться с домашними животными;</li>
+              <li>проносить бокалы и любую стеклянную посуду в зону бассейна.</li>
+            </ul>
+          </details>
+
+          <details class="term">
+            <summary>Страховой депозит (залог)</summary>
+            <p>По решению арендодателя может взиматься залог в размере 30% от стоимости проживания. Залог может быть запрошен полностью или частично в случаях:</p>
+            <ul>
+              <li>порча имущества, мебели, техники, текстиля или отделки дома;</li>
+              <li>дисциплинарные нарушения правил размещения и проживания, в том числе шум в неположенное время суток, использование оборудования в неустановленное время;</li>
+              <li>курение в доме или на территории, где это запрещено правилами;</li>
+              <li>проживание с домашними животными без предварительного согласования, если это запрещено условиями бронирования;</li>
+              <li>любые другие нарушения правил проживания, с которыми гость был знаком до заселения.</li>
+            </ul>
+          </details>
+        </div>
+
+        <!-- ПОДВАЛ -->
+        <footer class="footer">
+          <div class="footer__col">
+            <p class="footer__brand">Palma <em>dom</em></p>
+            <p>ул. 1-Зеленогурская, дом 6/5<br>Витебск, Беларусь</p>
+          </div>
+          <div class="footer__col">
+            <p><a href="tel:+375292588588">+375 29 258-85-88</a><br><a href="tel:+375297100866">+375 29 710-08-66</a></p>
+            <p><a href="https://www.instagram.com/palma.dom" target="_blank" rel="noopener">Instagram @palma.dom</a></p>
+          </div>
+          <p class="footer__copy">© Palma dom · принимаем гостей с 2013 года</p>
+        </footer>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ БИБЛИОТЕКИ ============ -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+
+  <!-- Наш код -->
+  <script src="script.js"></script>
+</body>
+</html>
